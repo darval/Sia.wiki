@@ -8,3 +8,8 @@ You can view the clients connected at: http://209.182.216.47/clients.html
 Marlin Example: 
 
     ./marlin -H 209.182.216.47:3333 -u YourAddress.YourWorker -I 20 -v
+
+## Status
+I am adding this section to try to keep any interested informed of progress I am making.  It is never as quick as any of us want, but there is usually progress of some sort to report.  I will try to keep the updates at a weekly pace.
+
+Oct 29, 2017 -  Last week I introduced my first attempt at storing the data in a persistent database (sqlite3).  This worked but it quickly became apparent that the current approach is not scalable.  My attempt this weekend reduced the number of errors by an order of magnitude, but didn't remove the problem. I am sure everyone trying to write a pool has learned the same thing so I am currently rethinking both the approach and schema used.  This may mean no externally visible changes until I get something I think is more scalable than what I currently have.
