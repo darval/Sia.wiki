@@ -1,9 +1,9 @@
 ## Main net test site
 Although this software is still being developed, there is usually a test site running on the main net.  You can point your mining client at tcp+stratum://209.182.216.47:3333
 You currently must set the user to a valid saicoin wallet address.  Password is ignored.
-You can view the clients connected at: http://209.182.216.47/clients.html
+You can view the clients connected at: http://209.182.216.47
 
-# Note: There is no accounting, so any hash rate you throw at this is being donated to help test the software
+# Note: There is now account tracking and internal accounts for all miners.  Payouts are currently manual. This is still early days, so bugs and other errors can still cause lost contributions.
 
 Marlin Example: 
 
@@ -11,6 +11,8 @@ Marlin Example:
 
 ## Status
 I am adding this section to try to keep any interested informed of progress I am making.  It is never as quick as any of us want, but there is usually progress of some sort to report.  I will try to keep the updates at a weekly pace.
+
+**Nov 25, 2017** - Updated the server with the latest software.  We now track and distribute block rewards to internal accounts which can be viewed with the client command.  Payouts from the internal accounts are still manual.  The payout scheme is proportional which is not a good scheme (pool hopping defeats it) but it is in place until something else can replace it.
 
 **Nov 19, 2017** - Cleaned up a bunch of minor, but annoying, issues which caused the db layer to incorrectly record (or miss) recording some shift info.  This would be critical once we start using that information to pay miners for their contributions.  Still appear to have either a memory leak, or just need a much larger working set than before tho.
 
